@@ -108,7 +108,7 @@ depends on the token in the `token` input.
 | ------------------- | --------------------- | ---------------------------------------------------------------------- |
 | `command`           | `plan`                | `plan`, `audit` or `validate`.                                         |
 | `config`            | `octoform.yml`        | Configuration file, relative to the working directory.                 |
-| `version`           | `1.0.1`               | Exact `MAJOR.MINOR.PATCH` version of `@hector21/octoform`.             |
+| `version`           | `1.3.0`               | Exact `MAJOR.MINOR.PATCH` version of `@hector21/octoform`.             |
 | `token`             |                       | Token for `plan` and `audit`. Octoform gets it only as `GITHUB_TOKEN`. |
 | `owner`             |                       | Limit `plan` or `audit` to these owners, one per line.                 |
 | `repo`              |                       | Limit `plan` or `audit` to one repository (`name` or `owner/name`).    |

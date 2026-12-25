@@ -15,7 +15,7 @@ test('defaults', () => {
   const inputs = read({});
   assert.equal(inputs.command, 'plan');
   assert.equal(inputs.config, 'octoform.yml');
-  assert.equal(inputs.version, '1.0.1');
+  assert.equal(inputs.version, '1.3.0');
   assert.equal(inputs.failOn, 'error');
   assert.equal(inputs.comment, true);
   assert.equal(inputs.verify, true);
