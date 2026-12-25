@@ -1,4 +1,4 @@
-name: Octoform
+name: Octoform Policy Check
 description: Compare GitHub accounts with a YAML policy, read only, and report the result.
 author: Hector Arrechea
 branding:
