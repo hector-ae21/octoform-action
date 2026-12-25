@@ -13,7 +13,7 @@ inputs:
     default: octoform.yml
   version:
     description: Exact MAJOR.MINOR.PATCH version of @hector21/octoform.
-    default: '1.0.1'
+    default: '1.3.0'
   token:
     description: >-
       Token that Octoform reads GitHub with. Used by plan and audit. It reaches
