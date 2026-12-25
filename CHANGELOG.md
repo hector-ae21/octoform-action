@@ -1,0 +1,18 @@
+# Changelog
+
+All notable changes to this project are documented in this file. The format
+follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this
+project uses [Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+## [1.0.0] - 2026-12-25
+
+The first version.
+
+### Added
+
+- Run `plan`, `audit` or `config validate` of Octoform, read only.
+- Report in the job summary and in one pull request comment.
+- Check of the registry signatures of the installed packages, and of the
+  provenance of Octoform.
