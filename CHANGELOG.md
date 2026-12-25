@@ -6,6 +6,14 @@ project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-26
+
+### Changed
+
+- The name in `action.yml` is `Octoform Policy Check`. GitHub Marketplace does not
+  accept `Octoform`, because an organization has that name. The reference in
+  `uses:` does not change.
+
 ## [1.1.0] - 2026-12-25
 
 ### Changed
