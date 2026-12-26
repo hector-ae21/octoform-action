@@ -168,6 +168,10 @@ A blocked run can also have pending changes.
 Read the [Octoform documentation](https://hector-ae21.github.io/octoform-docs/latest/)
 for the configuration format.
 
+## Support
+
+If this project is useful to you, you can support its maintenance on [Ko-fi](https://ko-fi.com/hectorae21).
+
 ## License
 
 [MIT](LICENSE)
