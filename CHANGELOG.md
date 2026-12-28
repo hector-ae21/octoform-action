@@ -6,6 +6,13 @@ project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-28
+
+### Security
+
+- The default version of Octoform is `1.3.1`, which has a security fix. It was `1.3.0`. A
+  workflow that sets `version` has to change it.
+
 ## [1.1.1] - 2026-12-26
 
 ### Changed
