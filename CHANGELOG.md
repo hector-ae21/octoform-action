@@ -6,6 +6,13 @@ project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-29
+
+### Changed
+
+- The default version of Octoform is `1.4.0`, which can declare the Dependabot runner and the AI
+  scans. It was `1.3.1`.
+
 ## [1.1.2] - 2026-12-28
 
 ### Security
