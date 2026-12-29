@@ -13,7 +13,7 @@ and, on pull requests, in one comment that it keeps up to date.
 | `validate` | `config validate` | No            |
 
 The action never applies changes. Run `apply` in a protected workflow, as the
-[documentation](https://hector-ae21.github.io/octoform-docs/latest/) describes.
+[documentation](https://docs.harrechea.dev/octoform/) describes.
 
 ## Validate the policy on pull requests
 
@@ -165,7 +165,7 @@ A blocked run can also have pending changes.
 
 ## More
 
-Read the [Octoform documentation](https://hector-ae21.github.io/octoform-docs/latest/)
+Read the [Octoform documentation](https://docs.harrechea.dev/octoform/)
 for the configuration format.
 
 ## Support
